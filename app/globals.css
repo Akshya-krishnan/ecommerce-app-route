@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.offers-section {
+  background-color: #ffffff;
+  padding: 40px 0 60px;
+}
+
+.offers-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.offers-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #ffb703;
+  margin-bottom: 30px;
+}
+
+
+.offers-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+
+.offer-card {
+  background-color: #ffffff;
+  padding: 28px;
+  border-radius: 8px;
+  border-left: 6px solid #ffb703;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.offer-card h3 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #111827;
+}
+
+.offer-card p {
+  font-size: 16px;
+  color: #4b5563;
+}
+
+
+.offer-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+
+@media (max-width: 900px) {
+  .offers-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+

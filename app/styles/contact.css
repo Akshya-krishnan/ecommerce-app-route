@@ -1,0 +1,95 @@
+.contact-hero {
+  background-image: url("https://t4.ftcdn.net/jpg/04/28/83/13/360_F_428831304_hJvIAY5N71vNZE2TOEFA19IWOlgwqJFO.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.contact-overlay {
+  background: rgba(0, 0, 0, 0.75);
+  min-height: 100vh;
+  padding: 60px 20px;
+  display: flex;
+  align-items: center;
+}
+
+.contact-line {
+  display: inline-block;
+  width: 5px;
+  height: 60px;
+  background-color: #f9b233;
+  margin-bottom: 20px;
+}
+
+.contact-title {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.contact-desc {
+  color: #dcdcdc;
+  max-width: 450px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.contact-details {
+  max-width: 450px;
+  width: 100%;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+  font-size: 1rem;
+  color: #fff;
+}
+
+.contact-icon {
+  font-size: 24px;
+  color: #f9b233;
+  flex-shrink: 0;
+}
+
+@media (max-width: 1024px) {
+  .contact-title {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-overlay {
+    padding: 50px 16px;
+  }
+
+  .contact-title {
+    font-size: 2.2rem;
+  }
+
+  .contact-desc,
+  .contact-details {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-title {
+    font-size: 1.9rem;
+  }
+
+  .contact-line {
+    height: 45px;
+  }
+
+  .contact-item {
+    font-size: 0.95rem;
+  }
+
+  .contact-icon {
+    font-size: 20px;
+  }
+}
